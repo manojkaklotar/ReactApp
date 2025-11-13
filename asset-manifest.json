@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/manojkaklotar/ReactApp/static/css/main.f855e6bc.css",
+    "main.js": "/manojkaklotar/ReactApp/static/js/main.a0d906b2.js",
+    "static/js/453.117b0875.chunk.js": "/manojkaklotar/ReactApp/static/js/453.117b0875.chunk.js",
+    "index.html": "/manojkaklotar/ReactApp/index.html",
+    "main.f855e6bc.css.map": "/manojkaklotar/ReactApp/static/css/main.f855e6bc.css.map",
+    "main.a0d906b2.js.map": "/manojkaklotar/ReactApp/static/js/main.a0d906b2.js.map",
+    "453.117b0875.chunk.js.map": "/manojkaklotar/ReactApp/static/js/453.117b0875.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.a0d906b2.js"
+  ]
+}
